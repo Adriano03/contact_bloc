@@ -1,0 +1,14 @@
+{
+    "contacts": [
+        {
+            "id": 3,
+            "name": "Bloc",
+            "email": "emial@teste.com"
+        },
+        {
+            "id": 4,
+            "name": "Adriano Reis",
+            "email": "fake@email.com"
+        }
+    ]
+}
